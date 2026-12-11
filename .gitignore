@@ -1,0 +1,7 @@
+@"
+venv/
+.env
+_pycache_/
+*.pyc
+sankranthi_sentiment_result.json
+"@ |
